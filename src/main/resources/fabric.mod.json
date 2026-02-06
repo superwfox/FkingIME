@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "fkingime",
+  "version": "${version}",
+  "name": "FkingIME",
+  "description": "A mod control IME while needed",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/fkingime/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "sudark2.Sudark.fkingime.client.FkingimeDataGenerator"
+    ],
+    "client": [
+      "sudark2.Sudark.fkingime.client.FkingimeClient"
+    ],
+    "main": [
+      "sudark2.Sudark.fkingime.Fkingime"
+    ]
+  },
+  "mixins": [
+    "fkingime.mixins.json",
+    {
+      "config": "fkingime.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
